@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main className="page">
       <section className="hero" aria-labelledby="hero-title">
-        <span className="eyebrow">Hero token</span>
+        <span className="eyebrow">Hero Token</span>
         <h1 id="hero-title">
           A token to help low-income residents access vital resources.
         </h1>
@@ -32,11 +32,19 @@ export default function Home() {
             <strong>Healthcare access</strong>
             Discover clinics, benefits, and preventative care options.
           </li>
-          <li id="impact">
+          <li>
             <strong>Transportation assistance</strong>
             Reach work, school, and appointments without extra barriers.
           </li>
         </ul>
+        <div className="impact" id="impact">
+          <strong>Real impact</strong>
+          <p>
+            By bringing essential services together in one place, Hero helps
+            residents spend less time searching for support and more time using
+            the resources they need.
+          </p>
+        </div>
       </section>
     </main>
   );

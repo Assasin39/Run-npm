@@ -116,6 +116,19 @@ a {
   margin-bottom: 0.45rem;
 }
 
+.impact {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--accent-soft);
+  color: var(--foreground);
+}
+
+.impact strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
 @media (max-width: 640px) {
   .hero {
     padding: 2rem;
